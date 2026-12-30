@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Form</title>
+</head>
+<body>
+    <h2>Contact Us</h2>
+ 
+    <form action="#" method="post">
+        <label for="fullname">Name:</label>
+        <input type="text" id="fullname" name="fullname"
+               placeholder="Enter your name" required>
+        <br><br>
+ 
+        <label for="phone">Phone Number:</label>
+        <input type="text" id="phone" name="phone"
+               placeholder="Enter phone number">
+        <br><br>
+ 
+        Preferred Contact Method:
+        <input type="radio" id="email" name="contact" value="Email">
+        <label for="email">Email</label>
+        <input type="radio" id="call" name="contact" value="Call">
+        <label for="call">Phone Call</label>
+        <br><br>
+ 
+        Services Required:
+        <input type="checkbox" id="web" name="service" value="Web Design">
+        <label for="web">Web Design</label>
+        <input type="checkbox" id="hosting" name="service" value="Hosting">
+        <label for="hosting">Hosting</label>
+        <br><br>
+ 
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="35"></textarea>
+        <br><br>
+ 
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
+
