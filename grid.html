@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Grid Layout</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+ 
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+ 
+        .grid-container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            grid-template-areas:
+                "header header"
+                "main sidebar"
+                "footer footer";
+            gap: 10px;
+            padding: 10px;
+        }
+ 
+        .header {
+            grid-area: header;
+            background: #24476b;
+            color: white;
+        }
+ 
+        .main {
+            grid-area: main;
+            background: #e5f1fb;
+            min-height: 180px;
+        }
+ 
+        .sidebar {
+            grid-area: sidebar;
+            background: #d5e8d4;
+        }
+ 
+        .footer {
+            grid-area: footer;
+            background: #eeeeee;
+        }
+ 
+        .grid-container > div {
+            padding: 25px;
+            text-align: center;
+        }
+ 
+        @media (max-width: 600px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+                grid-template-areas:
+                    "header"
+                    "main"
+                    "sidebar"
+                    "footer";
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <div class="header"><h1>Website Header</h1></div>
+        <div class="main">
+            <h2>Main Content</h2>
+            <p>This is the main content area.</p>
+        </div>
+        <div class="sidebar">
+            <h2>Sidebar</h2>
+            <p>Additional information.</p>
+        </div>
+        <div class="footer">Website Footer</div>
+    </div>
+</body>
+</html>
