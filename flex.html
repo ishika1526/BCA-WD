@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Flexbox Layout</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+ 
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+ 
+        header, footer {
+            background-color: #24476b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+ 
+        .container {
+            display: flex;
+            gap: 15px;
+            padding: 20px;
+        }
+ 
+        .box {
+            flex: 1;
+            background-color: #dceeff;
+            padding: 35px 15px;
+            text-align: center;
+            border: 1px solid #8bb5d8;
+        }
+ 
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header><h1>Responsive Flexbox Page</h1></header>
+ 
+    <div class="container">
+        <div class="box">Section One</div>
+        <div class="box">Section Two</div>
+        <div class="box">Section Three</div>
+    </div>
+ 
+    <footer>Website Footer</footer>
+</body>
+</html>
